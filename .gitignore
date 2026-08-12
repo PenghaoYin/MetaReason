@@ -1,0 +1,17 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Runtime logs
+log/
+logs/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+*~
