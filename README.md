@@ -6,7 +6,7 @@ Reasoning via Editing Meta Information for Solving Geometry Problems**.
 <div align="center">
 
 <p>
-  <a href="https://huggingface.co/pH202411/MetaConverter-Qwen3VL-7B-Instruct" target="_blank"><img src="https://img.shields.io/badge/🤗-MetaConverter-yellow" alt="MetaConverter Model"></a>
+  <a href="https://huggingface.co/pH202411/MetaConverter-Qwen3VL-8B-Instruct" target="_blank"><img src="https://img.shields.io/badge/🤗-MetaConverter-yellow" alt="MetaConverter Model"></a>
   <a href="https://huggingface.co/pH202411/MetaReason-RL" target="_blank"><img src="https://img.shields.io/badge/🤗-MetaReason--RL-yellow" alt="MetaReason-RL Model"></a>
   <a href="https://huggingface.co/datasets/pH202411/ExamGeo" target="_blank"><img src="https://img.shields.io/badge/🤗-ExamGeo-yellow" alt="ExamGeo Dataset"></a>
   <a href="https://huggingface.co/datasets/pH202411/TutorGeo" target="_blank"><img src="https://img.shields.io/badge/🤗-TutorGeo-yellow" alt="TutorGeo Dataset"></a>
